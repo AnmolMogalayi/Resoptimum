@@ -139,11 +139,6 @@ def main():
         50% { background-position: 100% 50%; }
         100% { background-position: 0% 50%; }
     }
-    @keyframes headingGlow {
-        0% { text-shadow: 0 0 5px rgba(139, 92, 246, 0.4); }
-        50% { text-shadow: 0 0 10px rgba(34, 211, 238, 0.6), 0 0 15px rgba(244, 114, 182, 0.4); }
-        100% { text-shadow: 0 0 5px rgba(139, 92, 246, 0.4); }
-    }
     @keyframes textShimmer {
         0% { background-position: 0% 50%; }
         50% { background-position: 100% 50%; }
@@ -233,28 +228,25 @@ def main():
 
     /* Main: typography & Animations */
     .main-title { 
-        background: linear-gradient(90deg, #ffffff, #22d3ee, #f472b6, #a78bfa, #ffffff, #8b5cf6, #22d3ee);
-        background-size: 300% auto;
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        font-size: 3.2rem !important;
-        font-weight: 800 !important; 
-        letter-spacing: -0.01em !important;
+        font-size: 3.5rem !important;
+        font-weight: 900 !important; 
         margin-bottom: 0.5rem !important;
-        animation: textShimmer 5s linear infinite, headingGlow 3s ease-in-out infinite;
-        display: flex;
-        align-items: center;
-        justify-content: flex-start;
+        display: block !important;
+        line-height: 1.2 !important;
     }
     .wave-char {
         display: inline-block;
-        animation: letterWave 2s ease-in-out infinite;
+        background: linear-gradient(90deg, #ffffff, #00ffff, #ffffff, #ff00ff, #ffffff);
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: textShimmer 4s linear infinite, letterWave 2s ease-in-out infinite;
     }
-    .main-title span.emoji {
+    .main-title .emoji {
         display: inline-block;
-        -webkit-text-fill-color: initial;
         margin-right: 15px;
-        font-size: 3.5rem;
+        font-size: 3.8rem;
+        vertical-align: middle;
     }
     .main h2, .main h3 { 
         color: rgba(255,255,255,0.98) !important; 
