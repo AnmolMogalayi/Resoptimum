@@ -42,8 +42,8 @@ Choose the specialized engine for your needs:
 
 ### 1️⃣ Installation
 ```bash
-git clone https://github.com/Arindam200/awesome-ai-apps.git
-cd rag_apps/resume_optimizer
+git clone https://github.com/AnmolMogalayi/Resoptimum.git
+cd Resoptimum
 pip install -r requirements.txt
 ```
 
