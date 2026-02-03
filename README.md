@@ -65,7 +65,7 @@ streamlit run main.py
 .
 ├── main.py              # 🚀 Main application & UI Logic
 ├── requirements.txt     # 📋 Dependencies
-├── Nebius.png           # 🎨 Brand Logo
+├── Resoptimum.png           # 🎨 Brand Logo
 └── .env                 # 🔑 API Secrets (Don't share!)
 ```
 

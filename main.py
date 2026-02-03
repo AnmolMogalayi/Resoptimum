@@ -351,7 +351,7 @@ def main():
     # Sidebar for configuration
     with st.sidebar:
         st.markdown('<div class="logo-container">', unsafe_allow_html=True)
-        st.image("./Nebius.png", width=220)
+        st.image("./Resoptimum.png", width=220)
         st.markdown('</div>', unsafe_allow_html=True)
 
         # Model selection (Nebius Token Factory models: https://docs.tokenfactory.nebius.com)
